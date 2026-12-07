@@ -4,7 +4,7 @@
     "AI News (Latent Space)": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-07T02:54:12.4870941+00:00",
+      "lastSuccessAt": "2026-12-07T13:28:57.1007191+00:00",
       "seenIds": [
         "guid:urn:latent-space:post:post_08a9d012-7e9c-4eae-aa3e-5804ad99c77d",
         "guid:urn:latent-space:post:post_fcc20518-eac9-4dc4-adce-9fbb651c1af9",
@@ -45,7 +45,7 @@
     "Anthropic": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-07T02:54:15.1620014+00:00",
+      "lastSuccessAt": "2026-12-07T13:29:01.9487125+00:00",
       "seenIds": [
         "url:4dc1b7a8c0508de0bbdad860c13f64b2",
         "url:f059aa0bec0fcff542c012f46dc4d2b5",
@@ -75,7 +75,7 @@
     "Ars Technica AI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-07T02:54:13.765525+00:00",
+      "lastSuccessAt": "2026-12-07T13:28:58.6980877+00:00",
       "seenIds": [
         "guid:https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
         "guid:https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
@@ -134,7 +134,7 @@
     "GitHub AI \u0026 ML": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-07T02:54:14.4733898+00:00",
+      "lastSuccessAt": "2026-12-07T13:29:01.142945+00:00",
       "seenIds": [
         "guid:https://github.blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
         "guid:https://github.blog/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
@@ -164,7 +164,7 @@
     "Google DeepMind": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-07T02:54:14.6151368+00:00",
+      "lastSuccessAt": "2026-12-07T13:29:01.3201367+00:00",
       "seenIds": [
         "guid:https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
         "guid:https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
@@ -228,7 +228,7 @@
     "Hugging Face": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-07T02:54:14.7071885+00:00",
+      "lastSuccessAt": "2026-12-07T13:29:01.4890783+00:00",
       "seenIds": [
         "guid:https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
         "guid:https://huggingface.co/blog/qwen4",
@@ -317,7 +317,7 @@
     },
     "Import AI": {
       "seeded": true,
-      "consecutiveFailures": 1,
+      "consecutiveFailures": 2,
       "lastSuccessAt": "2026-12-06T21:30:30.4371621+00:00",
       "seenIds": [
         "guid:https://importai.substack.com/p/import-ai-483-googles-self-healing",
@@ -347,7 +347,7 @@
     "Interconnects": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-07T02:54:14.412389+00:00",
+      "lastSuccessAt": "2026-12-07T13:29:01.0259204+00:00",
       "seenIds": [
         "guid:https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
         "guid:https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
@@ -376,8 +376,9 @@
     "MIT Technology Review AI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-07T02:54:13.8237849+00:00",
+      "lastSuccessAt": "2026-12-07T13:28:59.0427219+00:00",
       "seenIds": [
+        "guid:https://www.technologyreview.com/?p=1151253",
         "guid:https://www.technologyreview.com/?p=1148873",
         "guid:https://www.technologyreview.com/?p=1148908",
         "guid:https://www.technologyreview.com/?p=1148615",
@@ -409,7 +410,7 @@
     "Mistral AI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-07T02:54:14.7432091+00:00",
+      "lastSuccessAt": "2026-12-07T13:29:01.5725021+00:00",
       "seenIds": [
         "guid:https://mistral.ai/news/mistral-crash-dynamics/",
         "guid:https://mistral.ai/news/keyrings-textorca-watermark/",
@@ -472,7 +473,7 @@
     "OpenAI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-07T02:54:14.5471113+00:00",
+      "lastSuccessAt": "2026-12-07T13:29:01.2142397+00:00",
       "seenIds": [
         "guid:https://openai.com/index/joint-statement-recent-advances-cryptography",
         "guid:https://openai.com/business/customer-stories/sierra-internal-ai-codex",
@@ -587,8 +588,9 @@
     "Simon Willison": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-07T02:54:13.0680383+00:00",
+      "lastSuccessAt": "2026-12-07T13:28:57.507032+00:00",
       "seenIds": [
+        "guid:https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
         "guid:https://simonwillison.net/2026/Dec/6/datasette-apps/",
         "guid:https://simonwillison.net/2026/Dec/5/datasette-agent/",
         "guid:https://simonwillison.net/2026/Dec/5/datasette-llm/",
@@ -682,8 +684,9 @@
     "TechCrunch AI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-07T02:54:13.3999325+00:00",
+      "lastSuccessAt": "2026-12-07T13:28:57.8167509+00:00",
       "seenIds": [
+        "guid:https://techcrunch.com/?p=3195535",
         "guid:https://techcrunch.com/?p=3195787",
         "guid:https://techcrunch.com/?p=3195784",
         "guid:https://techcrunch.com/?p=3195780",
@@ -879,8 +882,11 @@
     "The Decoder": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-07T02:54:14.3325562+00:00",
+      "lastSuccessAt": "2026-12-07T13:29:00.8808322+00:00",
       "seenIds": [
+        "guid:https://the-decoder.com/?p=43802",
+        "guid:https://the-decoder.com/?p=43803",
+        "guid:https://the-decoder.com/?p=43797",
         "guid:https://the-decoder.com/?p=43792",
         "guid:https://the-decoder.com/?p=43783",
         "guid:https://the-decoder.com/?p=43779",
@@ -1052,8 +1058,9 @@
     "The Verge AI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-07T02:54:13.617885+00:00",
+      "lastSuccessAt": "2026-12-07T13:28:58.0760473+00:00",
       "seenIds": [
+        "guid:https://www.theverge.com/?p=1049105",
         "guid:https://www.theverge.com/?p=1051081",
         "guid:https://www.theverge.com/?p=1051064",
         "guid:https://www.theverge.com/?p=1050956",
