@@ -4,7 +4,7 @@
     "AI News (Latent Space)": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-12T18:58:10.1680885+00:00",
+      "lastSuccessAt": "2026-12-13T07:58:51.2739927+00:00",
       "seenIds": [
         "guid:urn:latent-space:post:post_a31d579b-d44b-4d9c-bc4e-493469d27fff",
         "guid:urn:latent-space:post:post_5629d44f-5edf-49cf-830d-7ceb70d30457",
@@ -50,7 +50,7 @@
     "Anthropic": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-12T18:58:14.1238389+00:00",
+      "lastSuccessAt": "2026-12-13T07:58:54.8303982+00:00",
       "seenIds": [
         "url:88ab0d834e140996004aa71005ddaa60",
         "url:4dc1b7a8c0508de0bbdad860c13f64b2",
@@ -81,7 +81,7 @@
     "Ars Technica AI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-12T18:58:11.8179037+00:00",
+      "lastSuccessAt": "2026-12-13T07:58:53.0042182+00:00",
       "seenIds": [
         "guid:https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
         "guid:https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
@@ -151,7 +151,7 @@
     "GitHub AI \u0026 ML": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-12T18:58:13.4959273+00:00",
+      "lastSuccessAt": "2026-12-13T07:58:54.055009+00:00",
       "seenIds": [
         "guid:https://github.blog/update-on-the-may-2026-github-security-incident",
         "guid:https://github.blog/github-availability-report-november-2026",
@@ -187,7 +187,7 @@
     "Google DeepMind": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-12T18:58:13.6493036+00:00",
+      "lastSuccessAt": "2026-12-13T07:58:54.2603728+00:00",
       "seenIds": [
         "guid:https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
         "guid:https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
@@ -255,7 +255,7 @@
     "Hugging Face": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-12T18:58:13.7406609+00:00",
+      "lastSuccessAt": "2026-12-13T07:58:54.3703306+00:00",
       "seenIds": [
         "guid:https://huggingface.co/blog/training-swarms-part-2",
         "guid:https://huggingface.co/blog/hf-s3ream",
@@ -358,7 +358,7 @@
     },
     "Import AI": {
       "seeded": true,
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 12,
       "lastSuccessAt": "2026-12-06T21:30:30.4371621+00:00",
       "seenIds": [
         "guid:https://importai.substack.com/p/import-ai-483-googles-self-healing",
@@ -388,7 +388,7 @@
     "Interconnects": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-12T18:58:13.4382465+00:00",
+      "lastSuccessAt": "2026-12-13T07:58:53.9516219+00:00",
       "seenIds": [
         "guid:https://www.interconnects.ai/p/advice-for-new-people-in-ml",
         "guid:https://www.interconnects.ai/p/rsis-human-factors",
@@ -419,7 +419,7 @@
     "MIT Technology Review AI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-12T18:58:11.911944+00:00",
+      "lastSuccessAt": "2026-12-13T07:58:53.0889175+00:00",
       "seenIds": [
         "guid:https://www.technologyreview.com/?p=1152208",
         "guid:https://www.technologyreview.com/?p=1151901",
@@ -458,7 +458,7 @@
     "Mistral AI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-12T18:58:13.8169796+00:00",
+      "lastSuccessAt": "2026-12-13T07:58:54.5437922+00:00",
       "seenIds": [
         "guid:https://mistral.ai/news/mistral-crash-dynamics/",
         "guid:https://mistral.ai/news/keyrings-textorca-watermark/",
@@ -521,7 +521,7 @@
     "OpenAI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-12T18:58:13.5643784+00:00",
+      "lastSuccessAt": "2026-12-13T07:58:54.1475143+00:00",
       "seenIds": [
         "guid:https://openai.com/index/introducing-gpt-6-3-astra",
         "guid:https://openai.com/business/customer-stories/mozilla-firefox-security",
@@ -648,8 +648,10 @@
     "Simon Willison": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-12T18:58:10.3009957+00:00",
+      "lastSuccessAt": "2026-12-13T07:58:52.0501938+00:00",
       "seenIds": [
+        "guid:https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+        "guid:https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
         "guid:https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
         "guid:https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
         "guid:https://simonwillison.net/2026/Dec/11/datasette-graphql/",
@@ -765,8 +767,9 @@
     "TechCrunch AI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-12T18:58:11.0460201+00:00",
+      "lastSuccessAt": "2026-12-13T07:58:52.36759+00:00",
       "seenIds": [
+        "guid:https://techcrunch.com/?p=3198274",
         "guid:https://techcrunch.com/?p=3198240",
         "guid:https://techcrunch.com/?p=3198263",
         "guid:https://techcrunch.com/?p=3198032",
@@ -1019,7 +1022,7 @@
     "The Decoder": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-12T18:58:13.2413425+00:00",
+      "lastSuccessAt": "2026-12-13T07:58:53.709335+00:00",
       "seenIds": [
         "guid:https://the-decoder.com/?p=44069",
         "guid:https://the-decoder.com/?p=44066",
@@ -1234,8 +1237,9 @@
     "The Verge AI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-12T18:58:11.7018189+00:00",
+      "lastSuccessAt": "2026-12-13T07:58:52.6788757+00:00",
       "seenIds": [
+        "guid:https://www.theverge.com/?p=1055420",
         "guid:https://www.theverge.com/?p=1055225",
         "guid:https://www.theverge.com/?p=1055263",
         "guid:https://www.theverge.com/?p=1055315",
