@@ -4,8 +4,9 @@
     "AI News (Latent Space)": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-15T11:28:04.5162407+00:00",
+      "lastSuccessAt": "2026-12-16T05:14:51.1112409+00:00",
       "seenIds": [
+        "guid:urn:latent-space:post:post_f58d054c-a12a-475e-bd66-05e99bd712af",
         "guid:urn:latent-space:post:post_0e995492-33e0-404a-86df-4f14a17de875",
         "guid:urn:latent-space:post:post_a31d579b-d44b-4d9c-bc4e-493469d27fff",
         "guid:urn:latent-space:post:post_5629d44f-5edf-49cf-830d-7ceb70d30457",
@@ -51,8 +52,10 @@
     "Anthropic": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-15T11:28:16.0503665+00:00",
+      "lastSuccessAt": "2026-12-16T05:15:06.8746022+00:00",
       "seenIds": [
+        "url:8613b98d30c20058ed6a42d168c33a0f",
+        "url:18c4d44b746c5f8c78752765e2e6d63f",
         "url:88ab0d834e140996004aa71005ddaa60",
         "url:4dc1b7a8c0508de0bbdad860c13f64b2",
         "url:f059aa0bec0fcff542c012f46dc4d2b5",
@@ -82,8 +85,10 @@
     "Ars Technica AI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-15T11:28:10.9674756+00:00",
+      "lastSuccessAt": "2026-12-16T05:14:57.3879319+00:00",
       "seenIds": [
+        "guid:https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+        "guid:https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
         "guid:https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
         "guid:https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
         "guid:https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
@@ -154,8 +159,9 @@
     "GitHub AI \u0026 ML": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-15T11:28:13.7925874+00:00",
+      "lastSuccessAt": "2026-12-16T05:15:01.7501114+00:00",
       "seenIds": [
+        "guid:https://github.blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
         "guid:https://github.blog/update-on-the-may-2026-github-security-incident",
         "guid:https://github.blog/github-availability-report-november-2026",
         "guid:https://github.blog/podcast-from-algoraves-to-quantum-computing",
@@ -190,8 +196,11 @@
     "Google DeepMind": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-15T11:28:15.2461159+00:00",
+      "lastSuccessAt": "2026-12-16T05:15:04.8160028+00:00",
       "seenIds": [
+        "guid:https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+        "guid:https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+        "guid:https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
         "guid:https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
         "guid:https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
         "guid:https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
@@ -258,8 +267,13 @@
     "Hugging Face": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-15T11:28:15.6437591+00:00",
+      "lastSuccessAt": "2026-12-16T05:15:06.0389478+00:00",
       "seenIds": [
+        "guid:https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+        "guid:https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+        "guid:https://huggingface.co/blog/ibm-research/rad-tfm",
+        "guid:https://huggingface.co/blog/diffusersjs",
+        "guid:https://huggingface.co/blog/phonon-small",
         "guid:https://huggingface.co/blog/ibm-research/programmatic-inference",
         "guid:https://huggingface.co/blog/training-swarms-part-2",
         "guid:https://huggingface.co/blog/hf-s3ream",
@@ -362,7 +376,7 @@
     },
     "Import AI": {
       "seeded": true,
-      "consecutiveFailures": 1,
+      "consecutiveFailures": 2,
       "lastSuccessAt": "2026-12-14T14:07:38.3128588+00:00",
       "seenIds": [
         "guid:https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
@@ -393,8 +407,9 @@
     "Interconnects": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-15T11:28:13.707562+00:00",
+      "lastSuccessAt": "2026-12-16T05:15:01.4211791+00:00",
       "seenIds": [
+        "guid:https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
         "guid:https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
         "guid:https://www.interconnects.ai/p/advice-for-new-people-in-ml",
         "guid:https://www.interconnects.ai/p/rsis-human-factors",
@@ -425,7 +440,7 @@
     "MIT Technology Review AI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-15T11:28:11.7300352+00:00",
+      "lastSuccessAt": "2026-12-16T05:14:57.4272968+00:00",
       "seenIds": [
         "guid:https://www.technologyreview.com/?p=1152972",
         "guid:https://www.technologyreview.com/?p=1152838",
@@ -467,7 +482,7 @@
     "Mistral AI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-15T11:28:15.7468187+00:00",
+      "lastSuccessAt": "2026-12-16T05:15:06.1276553+00:00",
       "seenIds": [
         "guid:https://mistral.ai/news/mistral-crash-dynamics/",
         "guid:https://mistral.ai/news/keyrings-textorca-watermark/",
@@ -530,8 +545,12 @@
     "OpenAI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-15T11:28:15.0796615+00:00",
+      "lastSuccessAt": "2026-12-16T05:15:03.5566298+00:00",
       "seenIds": [
+        "guid:https://openai.com/index/the-judgement-bubble",
+        "guid:https://openai.com/index/dynamic-weird-machine-programming",
+        "guid:https://openai.com/business/customer-stories/meesho-code-review-codex",
+        "guid:https://openai.com/index/enterprise-ai-in-2027",
         "guid:https://openai.com/index/norad-tracks-santa-2026",
         "guid:https://openai.com/index/meet-skydive",
         "guid:https://openai.com/index/is-insurance-the-answer",
@@ -664,8 +683,13 @@
     "Simon Willison": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-15T11:28:05.2412326+00:00",
+      "lastSuccessAt": "2026-12-16T05:14:52.9808284+00:00",
       "seenIds": [
+        "guid:https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+        "guid:https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+        "guid:https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+        "guid:https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+        "guid:https://simonwillison.net/2026/Dec/15/hn-50906511/",
         "guid:https://simonwillison.net/2026/Dec/14/refactoring-tables/",
         "guid:https://simonwillison.net/2026/Dec/14/sarah-drasner/",
         "guid:https://simonwillison.net/2026/Dec/14/sqlite-utils/",
@@ -788,8 +812,20 @@
     "TechCrunch AI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-15T11:28:06.9232493+00:00",
+      "lastSuccessAt": "2026-12-16T05:14:55.9175716+00:00",
       "seenIds": [
+        "guid:https://techcrunch.com/?p=3198325",
+        "guid:https://techcrunch.com/?p=3199338",
+        "guid:https://techcrunch.com/?p=3199281",
+        "guid:https://techcrunch.com/?p=3199070",
+        "guid:https://techcrunch.com/?p=3199191",
+        "guid:https://techcrunch.com/?p=3197985",
+        "guid:https://techcrunch.com/?p=3199101",
+        "guid:https://techcrunch.com/?p=3198785",
+        "guid:https://techcrunch.com/?p=3198486",
+        "guid:https://techcrunch.com/?p=3198726",
+        "guid:https://techcrunch.com/?p=3198723",
+        "guid:https://techcrunch.com/?p=3198487",
         "guid:https://techcrunch.com/?p=3198614",
         "guid:https://techcrunch.com/?p=3198430",
         "guid:https://techcrunch.com/?p=3198446",
@@ -1053,8 +1089,18 @@
     "The Decoder": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-15T11:28:13.5892672+00:00",
+      "lastSuccessAt": "2026-12-16T05:15:01.0737539+00:00",
       "seenIds": [
+        "guid:https://the-decoder.com/?p=44242",
+        "guid:https://the-decoder.com/?p=44232",
+        "guid:https://the-decoder.com/?p=44230",
+        "guid:https://the-decoder.com/?p=44221",
+        "guid:https://the-decoder.com/?p=44211",
+        "guid:https://the-decoder.com/?p=44205",
+        "guid:https://the-decoder.com/?p=44197",
+        "guid:https://the-decoder.com/?p=44194",
+        "guid:https://the-decoder.com/?p=44183",
+        "guid:https://the-decoder.com/?p=44188",
         "guid:https://the-decoder.com/?p=44172",
         "guid:https://the-decoder.com/?p=44168",
         "guid:https://the-decoder.com/?p=44161",
@@ -1284,8 +1330,18 @@
     "The Verge AI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-15T11:28:10.2450637+00:00",
+      "lastSuccessAt": "2026-12-16T05:14:56.8960448+00:00",
       "seenIds": [
+        "guid:https://www.theverge.com/?p=1057060",
+        "guid:https://www.theverge.com/?p=1056950",
+        "guid:https://www.theverge.com/?p=1056752",
+        "guid:https://www.theverge.com/?p=1056824",
+        "guid:https://www.theverge.com/?p=1056741",
+        "guid:https://www.theverge.com/?p=1056516",
+        "guid:https://www.theverge.com/?p=1056001",
+        "guid:https://www.theverge.com/?p=1056406",
+        "guid:https://www.theverge.com/?p=1049455",
+        "guid:https://www.theverge.com/?p=1056214",
         "guid:https://www.theverge.com/?p=1055846",
         "guid:https://www.theverge.com/?p=1055610",
         "guid:https://www.theverge.com/?p=1055729",
