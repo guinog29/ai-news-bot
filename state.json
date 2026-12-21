@@ -4,7 +4,7 @@
     "AI News (Latent Space)": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-21T08:56:18.9300734+00:00",
+      "lastSuccessAt": "2026-12-21T18:58:39.3285738+00:00",
       "seenIds": [
         "guid:urn:latent-space:post:post_28709dac-4aa5-40e1-af42-dcf09cc6f8b9",
         "guid:urn:latent-space:post:post_2faf7659-228a-488b-8f53-918e14ce0c76",
@@ -55,8 +55,9 @@
     "Anthropic": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-21T08:56:21.2833751+00:00",
+      "lastSuccessAt": "2026-12-21T18:58:47.6720701+00:00",
       "seenIds": [
+        "url:324818f1b837d9e5ce3cb6a5ebb6b9d4",
         "url:d6aa18c5f02ff355fee80d7ced14b557",
         "url:cf141fdc12f8c7b19cbcf64507cfe5ff",
         "url:8613b98d30c20058ed6a42d168c33a0f",
@@ -90,8 +91,9 @@
     "Ars Technica AI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-21T08:56:19.861735+00:00",
+      "lastSuccessAt": "2026-12-21T18:58:43.4572003+00:00",
       "seenIds": [
+        "guid:https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
         "guid:https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
         "guid:https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
         "guid:https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
@@ -174,8 +176,10 @@
     "GitHub AI \u0026 ML": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-21T08:56:20.5864966+00:00",
+      "lastSuccessAt": "2026-12-21T18:58:45.841267+00:00",
       "seenIds": [
+        "guid:https://github.blog/highlights-from-git-2-98",
+        "guid:https://github.blog/these-are-the-copilot-skills-github-employees-use-every-day",
         "guid:https://github.blog/adding-custom-codeql-queries-to-code-scanning",
         "guid:https://github.blog/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
         "guid:https://github.blog/how-to-use-evals-to-make-github-copilot-more-effective",
@@ -214,7 +218,7 @@
     "Google DeepMind": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-21T08:56:20.7720481+00:00",
+      "lastSuccessAt": "2026-12-21T18:58:46.5798623+00:00",
       "seenIds": [
         "guid:https://deepmind.google/blog/introducing-gemini-helium/",
         "guid:https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
@@ -288,8 +292,10 @@
     "Hugging Face": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-21T08:56:20.8069578+00:00",
+      "lastSuccessAt": "2026-12-21T18:58:46.9829295+00:00",
       "seenIds": [
+        "guid:https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+        "guid:https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
         "guid:https://huggingface.co/blog/qwen4-harness-adapters",
         "guid:https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
         "guid:https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
@@ -406,7 +412,7 @@
     },
     "Import AI": {
       "seeded": true,
-      "consecutiveFailures": 20,
+      "consecutiveFailures": 21,
       "lastSuccessAt": "2026-12-17T10:01:29.1671853+00:00",
       "seenIds": [
         "guid:https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
@@ -437,7 +443,7 @@
     "Interconnects": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-21T08:56:20.5220052+00:00",
+      "lastSuccessAt": "2026-12-21T18:58:44.9439528+00:00",
       "seenIds": [
         "guid:https://www.interconnects.ai/p/anthropics-guardrails-against-open",
         "guid:https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
@@ -471,7 +477,7 @@
     "MIT Technology Review AI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-21T08:56:19.9214779+00:00",
+      "lastSuccessAt": "2026-12-21T18:58:43.4883638+00:00",
       "seenIds": [
         "guid:https://www.technologyreview.com/?p=1153367",
         "guid:https://www.technologyreview.com/?p=1153039",
@@ -517,7 +523,7 @@
     "Mistral AI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-21T08:56:20.8902891+00:00",
+      "lastSuccessAt": "2026-12-21T18:58:47.0646917+00:00",
       "seenIds": [
         "guid:https://mistral.ai/news/mistral-5/",
         "guid:https://mistral.ai/news/mistral-crash-dynamics/",
@@ -581,8 +587,11 @@
     "OpenAI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-21T08:56:20.6988041+00:00",
+      "lastSuccessAt": "2026-12-21T18:58:46.4510165+00:00",
       "seenIds": [
+        "guid:https://openai.com/index/voyager",
+        "guid:https://openai.com/index/gpt-ada-physics",
+        "guid:https://openai.com/index/next-generation-game-development",
         "guid:https://openai.com/business/customer-stories/abundance-wealth-counselors",
         "guid:https://openai.com/business/customer-stories/qodo",
         "guid:https://openai.com/index/faster-inference-with-etched",
@@ -730,7 +739,7 @@
     "Simon Willison": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-21T08:56:19.031518+00:00",
+      "lastSuccessAt": "2026-12-21T18:58:39.437836+00:00",
       "seenIds": [
         "guid:https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
         "guid:https://simonwillison.net/2026/Dec/19/datasette-io/",
@@ -878,8 +887,15 @@
     "TechCrunch AI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-21T08:56:19.0665957+00:00",
+      "lastSuccessAt": "2026-12-21T18:58:40.5062266+00:00",
       "seenIds": [
+        "guid:https://techcrunch.com/?p=3202001",
+        "guid:https://techcrunch.com/?p=3201974",
+        "guid:https://techcrunch.com/?p=3201973",
+        "guid:https://techcrunch.com/?p=3201163",
+        "guid:https://techcrunch.com/?p=3201927",
+        "guid:https://techcrunch.com/?p=3201831",
+        "guid:https://techcrunch.com/?p=3201834",
         "guid:https://techcrunch.com/?p=3201732",
         "guid:https://techcrunch.com/?p=3201818",
         "guid:https://techcrunch.com/?p=3201807",
@@ -1172,21 +1188,21 @@
         "guid:https://techcrunch.com/?p=3189047",
         "guid:https://techcrunch.com/?p=3189053",
         "guid:https://techcrunch.com/?p=3188979",
-        "guid:https://techcrunch.com/?p=3188848",
-        "guid:https://techcrunch.com/?p=3188985",
-        "guid:https://techcrunch.com/?p=3188489",
-        "guid:https://techcrunch.com/?p=3188907",
-        "guid:https://techcrunch.com/?p=3188900",
-        "guid:https://techcrunch.com/?p=3188899",
-        "guid:https://techcrunch.com/?p=3188528",
-        "guid:https://techcrunch.com/?p=3188803"
+        "guid:https://techcrunch.com/?p=3188848"
       ]
     },
     "The Decoder": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-21T08:56:20.3751296+00:00",
+      "lastSuccessAt": "2026-12-21T18:58:44.7662676+00:00",
       "seenIds": [
+        "guid:https://the-decoder.com/?p=44567",
+        "guid:https://the-decoder.com/?p=44563",
+        "guid:https://the-decoder.com/?p=44538",
+        "guid:https://the-decoder.com/?p=44552",
+        "guid:https://the-decoder.com/?p=44543",
+        "guid:https://the-decoder.com/?p=44533",
+        "guid:https://the-decoder.com/?p=44525",
         "guid:https://the-decoder.com/?p=44521",
         "guid:https://the-decoder.com/?p=44511",
         "guid:https://the-decoder.com/?p=44512",
@@ -1477,8 +1493,11 @@
     "The Verge AI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-21T08:56:19.6980837+00:00",
+      "lastSuccessAt": "2026-12-21T18:58:43.1918001+00:00",
       "seenIds": [
+        "guid:https://www.theverge.com/?p=1059554",
+        "guid:https://www.theverge.com/?p=1060096",
+        "guid:https://www.theverge.com/?p=1056947",
         "guid:https://www.theverge.com/?p=1060034",
         "guid:https://www.theverge.com/?p=1059950",
         "guid:https://www.theverge.com/?p=1059120",
