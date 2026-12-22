@@ -4,8 +4,9 @@
     "AI News (Latent Space)": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-22T01:26:40.4511381+00:00",
+      "lastSuccessAt": "2026-12-22T07:58:42.833982+00:00",
       "seenIds": [
+        "guid:urn:latent-space:post:post_6dfda6ef-be7a-4fd7-bd07-664316401831",
         "guid:urn:latent-space:post:post_28709dac-4aa5-40e1-af42-dcf09cc6f8b9",
         "guid:urn:latent-space:post:post_2faf7659-228a-488b-8f53-918e14ce0c76",
         "guid:urn:latent-space:post:post_92737ffe-f24e-4730-8e56-69bc4c4bbd91",
@@ -55,7 +56,7 @@
     "Anthropic": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-22T01:26:49.0938933+00:00",
+      "lastSuccessAt": "2026-12-22T07:58:45.5999113+00:00",
       "seenIds": [
         "url:dddb47cfb9befdde06702ce4ca9dd16a",
         "url:324818f1b837d9e5ce3cb6a5ebb6b9d4",
@@ -92,7 +93,7 @@
     "Ars Technica AI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-22T01:26:45.1680638+00:00",
+      "lastSuccessAt": "2026-12-22T07:58:43.5582518+00:00",
       "seenIds": [
         "guid:https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
         "guid:https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
@@ -180,7 +181,7 @@
     "GitHub AI \u0026 ML": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-22T01:26:47.2011713+00:00",
+      "lastSuccessAt": "2026-12-22T07:58:44.5451886+00:00",
       "seenIds": [
         "guid:https://github.blog/highlights-from-git-2-98",
         "guid:https://github.blog/these-are-the-copilot-skills-github-employees-use-every-day",
@@ -222,7 +223,7 @@
     "Google DeepMind": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-22T01:26:48.0840718+00:00",
+      "lastSuccessAt": "2026-12-22T07:58:44.9089968+00:00",
       "seenIds": [
         "guid:https://deepmind.google/blog/introducing-gemini-helium/",
         "guid:https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
@@ -296,7 +297,7 @@
     "Hugging Face": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-22T01:26:48.2092569+00:00",
+      "lastSuccessAt": "2026-12-22T07:58:45.0057782+00:00",
       "seenIds": [
         "guid:https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
         "guid:https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
@@ -416,7 +417,7 @@
     },
     "Import AI": {
       "seeded": true,
-      "consecutiveFailures": 22,
+      "consecutiveFailures": 23,
       "lastSuccessAt": "2026-12-17T10:01:29.1671853+00:00",
       "seenIds": [
         "guid:https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
@@ -447,7 +448,7 @@
     "Interconnects": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-22T01:26:46.989398+00:00",
+      "lastSuccessAt": "2026-12-22T07:58:44.340578+00:00",
       "seenIds": [
         "guid:https://www.interconnects.ai/p/anthropics-guardrails-against-open",
         "guid:https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
@@ -481,7 +482,7 @@
     "MIT Technology Review AI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-22T01:26:45.4400141+00:00",
+      "lastSuccessAt": "2026-12-22T07:58:43.6403929+00:00",
       "seenIds": [
         "guid:https://www.technologyreview.com/?p=1154381",
         "guid:https://www.technologyreview.com/?p=1153367",
@@ -528,7 +529,7 @@
     "Mistral AI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-22T01:26:48.4135984+00:00",
+      "lastSuccessAt": "2026-12-22T07:58:45.3231512+00:00",
       "seenIds": [
         "guid:https://mistral.ai/news/mistral-5/",
         "guid:https://mistral.ai/news/mistral-crash-dynamics/",
@@ -592,7 +593,7 @@
     "OpenAI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-22T01:26:47.9613102+00:00",
+      "lastSuccessAt": "2026-12-22T07:58:44.6692279+00:00",
       "seenIds": [
         "guid:https://openai.com/index/introducing-gpt-6-2-cyber",
         "guid:https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
@@ -747,7 +748,7 @@
     "Simon Willison": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-22T01:26:42.4011122+00:00",
+      "lastSuccessAt": "2026-12-22T07:58:42.9364567+00:00",
       "seenIds": [
         "guid:https://simonwillison.net/2026/Dec/21/artificial-analysis/",
         "guid:https://simonwillison.net/2026/Dec/21/claude-5-6/",
@@ -898,7 +899,7 @@
     "TechCrunch AI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-22T01:26:43.6644905+00:00",
+      "lastSuccessAt": "2026-12-22T07:58:43.113355+00:00",
       "seenIds": [
         "guid:https://techcrunch.com/?p=3201977",
         "guid:https://techcrunch.com/?p=3202086",
@@ -1205,7 +1206,7 @@
     "The Decoder": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-22T01:26:46.5703553+00:00",
+      "lastSuccessAt": "2026-12-22T07:58:44.1883352+00:00",
       "seenIds": [
         "guid:https://the-decoder.com/?p=44578",
         "guid:https://the-decoder.com/?p=44573",
@@ -1506,7 +1507,7 @@
     "The Verge AI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-22T01:26:44.4340612+00:00",
+      "lastSuccessAt": "2026-12-22T07:58:43.2403257+00:00",
       "seenIds": [
         "guid:https://www.theverge.com/?p=1060680",
         "guid:https://www.theverge.com/?p=1060317",
