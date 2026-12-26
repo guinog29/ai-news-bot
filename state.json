@@ -4,7 +4,7 @@
     "AI News (Latent Space)": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-26T19:43:41.2747961+00:00",
+      "lastSuccessAt": "2026-12-26T23:03:52.3474247+00:00",
       "seenIds": [
         "guid:urn:latent-space:post:post_63d76fc3-4530-476a-b1a7-29f2bae2e401",
         "guid:urn:latent-space:post:post_424edfb1-ba8c-4008-9309-24206e45a4ac",
@@ -58,7 +58,7 @@
     "Anthropic": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-26T19:43:44.7500703+00:00",
+      "lastSuccessAt": "2026-12-26T23:03:55.194888+00:00",
       "seenIds": [
         "url:dddb47cfb9befdde06702ce4ca9dd16a",
         "url:324818f1b837d9e5ce3cb6a5ebb6b9d4",
@@ -95,7 +95,7 @@
     "Ars Technica AI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-26T19:43:42.4366987+00:00",
+      "lastSuccessAt": "2026-12-26T23:03:53.3325531+00:00",
       "seenIds": [
         "guid:https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
         "guid:https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
@@ -187,7 +187,7 @@
     "GitHub AI \u0026 ML": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-26T19:43:43.8081527+00:00",
+      "lastSuccessAt": "2026-12-26T23:03:54.2176858+00:00",
       "seenIds": [
         "guid:https://github.blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
         "guid:https://github.blog/highlights-from-git-2-98",
@@ -230,7 +230,7 @@
     "Google DeepMind": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-26T19:43:44.079878+00:00",
+      "lastSuccessAt": "2026-12-26T23:03:54.5330792+00:00",
       "seenIds": [
         "guid:https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
         "guid:https://deepmind.google/blog/introducing-gemini-helium/",
@@ -305,7 +305,7 @@
     "Hugging Face": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-26T19:43:44.162086+00:00",
+      "lastSuccessAt": "2026-12-26T23:03:54.5844251+00:00",
       "seenIds": [
         "guid:https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
         "guid:https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
@@ -425,7 +425,7 @@
     },
     "Import AI": {
       "seeded": true,
-      "consecutiveFailures": 15,
+      "consecutiveFailures": 16,
       "lastSuccessAt": "2026-12-23T01:46:49.4743539+00:00",
       "seenIds": [
         "guid:https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
@@ -456,7 +456,7 @@
     "Interconnects": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-26T19:43:43.6263964+00:00",
+      "lastSuccessAt": "2026-12-26T23:03:54.1083158+00:00",
       "seenIds": [
         "guid:https://www.interconnects.ai/p/anthropics-guardrails-against-open",
         "guid:https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
@@ -490,7 +490,7 @@
     "MIT Technology Review AI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-26T19:43:42.5168595+00:00",
+      "lastSuccessAt": "2026-12-26T23:03:53.3766473+00:00",
       "seenIds": [
         "guid:https://www.technologyreview.com/?p=1151655",
         "guid:https://www.technologyreview.com/?p=1154595",
@@ -541,7 +541,7 @@
     "Mistral AI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-26T19:43:44.2597251+00:00",
+      "lastSuccessAt": "2026-12-26T23:03:54.7617484+00:00",
       "seenIds": [
         "guid:https://mistral.ai/news/mistral-discovery/",
         "guid:https://mistral.ai/news/mistral-5/",
@@ -606,7 +606,7 @@
     "OpenAI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-26T19:43:43.9228322+00:00",
+      "lastSuccessAt": "2026-12-26T23:03:54.365489+00:00",
       "seenIds": [
         "guid:https://openai.com/index/surprising-agent-behavior-in-eim1",
         "guid:https://openai.com/index/animating-worlds",
@@ -766,7 +766,7 @@
     "Simon Willison": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-26T19:43:41.3730309+00:00",
+      "lastSuccessAt": "2026-12-26T23:03:52.5183587+00:00",
       "seenIds": [
         "guid:https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
         "guid:https://simonwillison.net/2026/Dec/26/sholto-douglas/",
@@ -929,8 +929,9 @@
     "TechCrunch AI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-26T19:43:42.145723+00:00",
+      "lastSuccessAt": "2026-12-26T23:03:53.0532329+00:00",
       "seenIds": [
+        "guid:https://techcrunch.com/?p=3203707",
         "guid:https://techcrunch.com/?p=3203703",
         "guid:https://techcrunch.com/?p=3203654",
         "guid:https://techcrunch.com/?p=3203542",
@@ -1229,14 +1230,13 @@
         "guid:https://techcrunch.com/?p=3189746",
         "guid:https://techcrunch.com/?p=3189752",
         "guid:https://techcrunch.com/?p=3189743",
-        "guid:https://techcrunch.com/?p=3189688",
-        "guid:https://techcrunch.com/?p=3189640"
+        "guid:https://techcrunch.com/?p=3189688"
       ]
     },
     "The Decoder": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-26T19:43:43.3515597+00:00",
+      "lastSuccessAt": "2026-12-26T23:03:53.8839841+00:00",
       "seenIds": [
         "guid:https://the-decoder.com/?p=44846",
         "guid:https://the-decoder.com/?p=44832",
@@ -1543,7 +1543,7 @@
     "The Verge AI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-26T19:43:42.2227168+00:00",
+      "lastSuccessAt": "2026-12-26T23:03:53.1222643+00:00",
       "seenIds": [
         "guid:https://www.theverge.com/?p=1057707",
         "guid:https://www.theverge.com/?p=1062692",
