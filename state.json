@@ -4,7 +4,7 @@
     "AI News (Latent Space)": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2027-01-02T03:42:58.667482+00:00",
+      "lastSuccessAt": "2027-01-02T10:52:33.5145925+00:00",
       "seenIds": [
         "guid:urn:latent-space:post:post_c9eb8267-8b16-4049-873c-5ec71bede16f",
         "guid:urn:latent-space:post:post_1e406239-0572-45de-b54d-de140114b2f0",
@@ -62,7 +62,7 @@
     "Anthropic": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2027-01-02T03:43:01.4889191+00:00",
+      "lastSuccessAt": "2027-01-02T10:52:36.4148444+00:00",
       "seenIds": [
         "url:dddb47cfb9befdde06702ce4ca9dd16a",
         "url:324818f1b837d9e5ce3cb6a5ebb6b9d4",
@@ -99,7 +99,7 @@
     "Ars Technica AI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2027-01-02T03:42:59.3977569+00:00",
+      "lastSuccessAt": "2027-01-02T10:52:34.3911603+00:00",
       "seenIds": [
         "guid:https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
         "guid:https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
@@ -193,7 +193,7 @@
     "GitHub AI \u0026 ML": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2027-01-02T03:43:00.5159805+00:00",
+      "lastSuccessAt": "2027-01-02T10:52:35.619215+00:00",
       "seenIds": [
         "guid:https://github.blog/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
         "guid:https://github.blog/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
@@ -239,7 +239,7 @@
     "Google DeepMind": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2027-01-02T03:43:00.8154104+00:00",
+      "lastSuccessAt": "2027-01-02T10:52:35.9524193+00:00",
       "seenIds": [
         "guid:https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
         "guid:https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
@@ -315,7 +315,7 @@
     "Hugging Face": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2027-01-02T03:43:00.9378818+00:00",
+      "lastSuccessAt": "2027-01-02T10:52:36.0556927+00:00",
       "seenIds": [
         "guid:https://huggingface.co/blog/agentic-resource-discovery",
         "guid:https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
@@ -436,8 +436,8 @@
     },
     "Import AI": {
       "seeded": true,
-      "consecutiveFailures": 7,
-      "lastSuccessAt": "2026-12-31T06:24:01.1235366+00:00",
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2027-01-02T10:52:35.2586214+00:00",
       "seenIds": [
         "guid:https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
         "guid:https://importai.substack.com/p/import-ai-483-googles-self-healing",
@@ -467,7 +467,7 @@
     "Interconnects": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2027-01-02T03:43:00.332078+00:00",
+      "lastSuccessAt": "2027-01-02T10:52:35.5313088+00:00",
       "seenIds": [
         "guid:https://www.interconnects.ai/p/2026-interconnects-year-in-review",
         "guid:https://www.interconnects.ai/p/anthropics-guardrails-against-open",
@@ -502,7 +502,7 @@
     "MIT Technology Review AI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2027-01-02T03:42:59.4903929+00:00",
+      "lastSuccessAt": "2027-01-02T10:52:34.4406325+00:00",
       "seenIds": [
         "guid:https://www.technologyreview.com/?p=1151655",
         "guid:https://www.technologyreview.com/?p=1154595",
@@ -553,7 +553,7 @@
     "Mistral AI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2027-01-02T03:43:01.0440001+00:00",
+      "lastSuccessAt": "2027-01-02T10:52:36.1530309+00:00",
       "seenIds": [
         "guid:https://mistral.ai/news/mistral-discovery/",
         "guid:https://mistral.ai/news/mistral-5/",
@@ -618,7 +618,7 @@
     "OpenAI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2027-01-02T03:43:00.6541518+00:00",
+      "lastSuccessAt": "2027-01-02T10:52:35.7123536+00:00",
       "seenIds": [
         "guid:https://openai.com/index/surprising-agent-behavior-in-eim1",
         "guid:https://openai.com/index/animating-worlds",
@@ -778,8 +778,9 @@
     "Simon Willison": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2027-01-02T03:42:59.087272+00:00",
+      "lastSuccessAt": "2027-01-02T10:52:34.0016308+00:00",
       "seenIds": [
+        "guid:https://simonwillison.net/2027/Jan/2/trivial/",
         "guid:https://simonwillison.net/2027/Jan/1/2026-in-llms/",
         "guid:https://simonwillison.net/2027/Jan/1/ben-collins/",
         "guid:https://simonwillison.net/2026/Dec/31/unkernel/",
@@ -952,7 +953,7 @@
     "TechCrunch AI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2027-01-02T03:42:59.1563544+00:00",
+      "lastSuccessAt": "2027-01-02T10:52:34.0462666+00:00",
       "seenIds": [
         "guid:https://techcrunch.com/?p=3133770",
         "guid:https://techcrunch.com/?p=3203975",
@@ -1259,8 +1260,9 @@
     "The Decoder": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2027-01-02T03:43:00.1242285+00:00",
+      "lastSuccessAt": "2027-01-02T10:52:35.2031652+00:00",
       "seenIds": [
+        "guid:https://the-decoder.com/?p=45113",
         "guid:https://the-decoder.com/?p=45107",
         "guid:https://the-decoder.com/?p=45087",
         "guid:https://the-decoder.com/?p=45097",
@@ -1559,14 +1561,13 @@
         "guid:https://the-decoder.com/?p=43279",
         "guid:https://the-decoder.com/?p=43270",
         "guid:https://the-decoder.com/?p=43274",
-        "guid:https://the-decoder.com/?p=43264",
-        "guid:https://the-decoder.com/?p=43263"
+        "guid:https://the-decoder.com/?p=43264"
       ]
     },
     "The Verge AI": {
       "seeded": true,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2027-01-02T03:42:59.2454797+00:00",
+      "lastSuccessAt": "2027-01-02T10:52:34.0769023+00:00",
       "seenIds": [
         "guid:https://www.theverge.com/?p=1064085",
         "guid:https://www.theverge.com/?p=1063985",
